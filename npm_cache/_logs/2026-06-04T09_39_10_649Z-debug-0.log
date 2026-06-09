@@ -1,0 +1,94 @@
+0 verbose cli /opt/homebrew/Cellar/node/26.0.0/bin/node /opt/homebrew/bin/npm
+1 info using npm@11.12.1
+2 info using node@v26.0.0
+3 silly config load:file:/opt/homebrew/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/apple/flutter_projects/funFact/funfact-app/.npmrc
+5 silly config load:file:/Users/apple/.npmrc
+6 silly config load:file:/opt/homebrew/etc/npmrc
+7 verbose title npm install gsap
+8 verbose argv "--registry" "https://registry.npmjs.org" "install" "gsap" "--cache" "./npm_cache"
+9 verbose logfile logs-max:10 dir:/Users/apple/flutter_projects/funFact/funfact-app/npm_cache/_logs/2026-06-04T09_39_10_649Z-
+10 verbose logfile /Users/apple/flutter_projects/funFact/funfact-app/npm_cache/_logs/2026-06-04T09_39_10_649Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4395630592 maxSize:1098907648 maxEntrySize:549453824
+13 verbose shrinkwrap failed to load node_modules/.package-lock.json out of date, updated: node_modules
+14 silly idealTree buildDeps
+15 silly fetch manifest gsap@*
+16 silly packumentCache full:https://registry.npmjs.org/gsap cache-miss
+17 http fetch GET https://registry.npmjs.org/gsap attempt 1 failed with ENOTFOUND
+18 http fetch GET https://registry.npmjs.org/gsap attempt 2 failed with ENOTFOUND
+19 http fetch GET https://registry.npmjs.org/gsap attempt 3 failed with ENOTFOUND
+20 silly placeDep ROOT gsap@ OK for: funfact-app@0.1.0 want: *
+21 silly fetch manifest yaml@^2.4.2
+22 silly packumentCache full:https://registry.npmjs.org/yaml cache-miss
+23 http fetch GET https://registry.npmjs.org/yaml attempt 1 failed with ENOTFOUND
+24 http fetch GET https://registry.npmjs.org/yaml attempt 2 failed with ENOTFOUND
+25 http fetch GET https://registry.npmjs.org/yaml attempt 3 failed with ENOTFOUND
+26 silly placeDep node_modules/tailwindcss yaml@ OK for: postcss-load-config@6.0.1 want: ^2.4.2
+27 warn ERESOLVE overriding peer dependency {
+27 warn ERESOLVE   code: 'ERESOLVE',
+27 warn ERESOLVE   edge: {
+27 warn ERESOLVE     type: 'peerOptional',
+27 warn ERESOLVE     name: 'yaml',
+27 warn ERESOLVE     spec: '^2.4.2',
+27 warn ERESOLVE     error: 'INVALID',
+27 warn ERESOLVE     from: {
+27 warn ERESOLVE       name: 'postcss-load-config',
+27 warn ERESOLVE       version: '6.0.1',
+27 warn ERESOLVE       location: 'node_modules/tailwindcss/node_modules/postcss-load-config',
+27 warn ERESOLVE       isWorkspace: false,
+27 warn ERESOLVE       dependents: [Array]
+27 warn ERESOLVE     }
+27 warn ERESOLVE   },
+27 warn ERESOLVE   dep: {
+27 warn ERESOLVE     name: 'yaml',
+27 warn ERESOLVE     version: undefined,
+27 warn ERESOLVE     errors: [ [FetchError] ],
+27 warn ERESOLVE     package: {},
+27 warn ERESOLVE     whileInstalling: {
+27 warn ERESOLVE       name: 'postcss-load-config',
+27 warn ERESOLVE       version: '6.0.1',
+27 warn ERESOLVE       path: '/Users/apple/flutter_projects/funFact/funfact-app/node_modules/tailwindcss/node_modules/postcss-load-config'
+27 warn ERESOLVE     },
+27 warn ERESOLVE     location: 'node_modules/yaml',
+27 warn ERESOLVE     isWorkspace: false,
+27 warn ERESOLVE     dependents: [ [Object] ]
+27 warn ERESOLVE   },
+27 warn ERESOLVE   force: false,
+27 warn ERESOLVE   isMine: false,
+27 warn ERESOLVE   strictPeerDeps: false,
+27 warn ERESOLVE   current: {
+27 warn ERESOLVE     name: 'yaml',
+27 warn ERESOLVE     version: undefined,
+27 warn ERESOLVE     errors: [ [FetchError] ],
+27 warn ERESOLVE     package: {},
+27 warn ERESOLVE     location: 'node_modules/tailwindcss/node_modules/yaml',
+27 warn ERESOLVE     isWorkspace: false,
+27 warn ERESOLVE     dependents: []
+27 warn ERESOLVE   }
+27 warn ERESOLVE }
+28 verbose type system
+29 verbose stack FetchError: request to https://registry.npmjs.org/gsap failed, reason: getaddrinfo ENOTFOUND registry.npmjs.org
+29 verbose stack     at ClientRequest.<anonymous> (/opt/homebrew/lib/node_modules/npm/node_modules/minipass-fetch/lib/index.js:130:14)
+29 verbose stack     at ClientRequest.emit (node:events:509:20)
+29 verbose stack     at emitErrorEvent (node:_http_client:109:11)
+29 verbose stack     at _destroy (node:_http_client:993:9)
+29 verbose stack     at onSocketNT (node:_http_client:1013:5)
+29 verbose stack     at process.processTicksAndRejections (node:internal/process/task_queues:91:21)
+30 error code ENOTFOUND
+31 error syscall getaddrinfo
+32 error errno ENOTFOUND
+33 error network request to https://registry.npmjs.org/gsap failed, reason: getaddrinfo ENOTFOUND registry.npmjs.org
+34 error network This is a problem related to network connectivity.
+34 error network In most cases you are behind a proxy or have bad network settings.
+34 error network
+34 error network If you are behind a proxy, please make sure that the 'proxy' config is set properly.  See: 'npm help config'
+35 silly unfinished npm timer reify 1780565951037
+36 silly unfinished npm timer reify:loadTrees 1780565951038
+37 verbose cwd /Users/apple/flutter_projects/funFact/funfact-app
+38 verbose os Darwin 25.3.0
+39 verbose node v26.0.0
+40 verbose npm  v11.12.1
+41 verbose exit 1
+42 verbose code 1
+43 error A complete log of this run can be found in: /Users/apple/flutter_projects/funFact/funfact-app/npm_cache/_logs/2026-06-04T09_39_10_649Z-debug-0.log
